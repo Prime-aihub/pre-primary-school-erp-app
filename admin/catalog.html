@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catalog Manager</title>
+
+<link rel="stylesheet" href="catalog.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<a href="dashboard.html">
+<i class="fas fa-arrow-left"></i>
+</a>
+
+<h2>Digital Catalog Manager</h2>
+
+</div>
+
+<div class="add-product-card">
+
+<h3>🛒 Add Product</h3>
+
+<form id="productForm">
+
+<input type="text"
+id="productName"
+placeholder="Product Name">
+
+<select id="category">
+
+<option>Uniform</option>
+<option>Books</option>
+<option>School Bag</option>
+<option>Stationery</option>
+<option>Water Bottle</option>
+<option>Lunch Box</option>
+<option>STEM Kit</option>
+
+</select>
+
+<input type="number"
+id="price"
+placeholder="Price">
+
+<input type="file"
+id="image">
+
+<textarea
+id="description"
+placeholder="Product Description">
+</textarea>
+
+<button type="submit">
+Add Product
+</button>
+
+</form>
+
+</div>
+
+<div class="products">
+
+<h3>Current Products</h3>
+
+<div class="product-card">
+
+<div class="product-info">
+
+<h4>School Bag</h4>
+
+<p>Category: School Bag</p>
+
+<p>₹899</p>
+
+</div>
+
+<div class="actions">
+
+<button class="edit-btn">
+Edit
+</button>
+
+<button class="delete-btn">
+Delete
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="catalog.js"></script>
+
+</body>
+</html>

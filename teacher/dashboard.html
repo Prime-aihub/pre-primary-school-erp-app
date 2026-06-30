@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Teacher Dashboard</title>
+
+<link rel="stylesheet" href="dashboard.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <div>
+            <h3>👩‍🏫 Welcome Back</h3>
+            <h1>Mrs. Sharma</h1>
+            <p>Class Teacher - Sr KG A</p>
+        </div>
+
+        <img src="https://i.pravatar.cc/150?img=32">
+
+    </div>
+
+    <div class="hero-card">
+
+        <h2>Today's Overview</h2>
+
+        <div class="overview">
+
+            <div>
+                <h3>32</h3>
+                <p>Students</p>
+            </div>
+
+            <div>
+                <h3>28</h3>
+                <p>Present</p>
+            </div>
+
+            <div>
+                <h3>4</h3>
+                <p>Absent</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="quick-grid">
+
+        <div class="card" id="attendanceCard">
+            <i class="fas fa-calendar-check"></i>
+            <h3>Attendance</h3>
+        </div>
+
+        <div class="card" id="homeworkCard">
+            <i class="fas fa-book"></i>
+            <h3>Homework</h3>
+        </div>
+
+        <div class="card" id="behaviorCard">
+            <i class="fas fa-smile"></i>
+            <h3>Behavior</h3>
+        </div>
+
+        <div class="card" id="academicsCard">
+            <i class="fas fa-chart-line"></i>
+            <h3>Academics</h3>
+        </div>
+
+    </div>
+
+    <div class="attendance-section">
+
+        <h2>Today's Attendance</h2>
+
+        <div class="student-list">
+
+            <div class="student">
+
+                <span>Vikrant Patil</span>
+
+                <div>
+                    <button class="present">P</button>
+                    <button class="absent">A</button>
+                </div>
+
+            </div>
+
+            <div class="student">
+
+                <span>Aryan Sharma</span>
+
+                <div>
+                    <button class="present">P</button>
+                    <button class="absent">A</button>
+                </div>
+
+            </div>
+
+            <div class="student">
+
+                <span>Sneha Patil</span>
+
+                <div>
+                    <button class="present">P</button>
+                    <button class="absent">A</button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <button class="save-btn">
+            Save Attendance & Notify Parents
+        </button>
+
+    </div>
+
+    <div class="task-section">
+
+        <h2>Today's Tasks</h2>
+
+        <ul>
+            <li>📚 Upload Homework</li>
+            <li>📝 Update Academics</li>
+            <li>😊 Update Behavior Notes</li>
+            <li>📢 Send Class Notice</li>
+        </ul>
+
+    </div>
+
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>

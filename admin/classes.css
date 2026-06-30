@@ -1,0 +1,104 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f4f8ff;
+padding:20px;
+}
+
+.header{
+display:flex;
+align-items:center;
+gap:15px;
+margin-bottom:20px;
+}
+
+.header a{
+font-size:22px;
+color:#2563eb;
+}
+
+.top-actions{
+margin-bottom:20px;
+}
+
+.top-actions button{
+width:100%;
+padding:15px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:15px;
+font-size:16px;
+font-weight:600;
+cursor:pointer;
+}
+
+.stats{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+margin-bottom:20px;
+}
+
+.stat-card{
+background:white;
+padding:20px;
+text-align:center;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.class-list{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.class-card{
+background:white;
+padding:18px;
+border-radius:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.info p{
+margin-top:5px;
+color:#2563eb;
+}
+
+.info small{
+display:block;
+margin-top:5px;
+color:#777;
+}
+
+.actions{
+display:flex;
+gap:10px;
+}
+
+.view-btn{
+background:#22c55e;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:10px;
+cursor:pointer;
+}
+
+.edit-btn{
+background:#f59e0b;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:10px;
+cursor:pointer;
+}

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Class Attendance</title>
+
+<link rel="stylesheet" href="attendance.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <a href="dashboard.html">
+            <i class="fas fa-arrow-left"></i>
+        </a>
+
+        <div>
+            <h2>Attendance Register</h2>
+            <p>Class: Sr KG - A</p>
+        </div>
+
+    </div>
+
+    <div class="summary">
+
+        <div class="box">
+            <h3>32</h3>
+            <p>Total Students</p>
+        </div>
+
+        <div class="box">
+            <h3 id="presentCount">0</h3>
+            <p>Present</p>
+        </div>
+
+        <div class="box">
+            <h3 id="absentCount">0</h3>
+            <p>Absent</p>
+        </div>
+
+    </div>
+
+    <div class="attendance-list">
+
+        <div class="student">
+
+            <div>
+                <h4>Vikrant Patil</h4>
+                <small>Roll No: 01</small>
+            </div>
+
+            <div class="actions">
+
+                <button class="present-btn">
+                    Present
+                </button>
+
+                <button class="absent-btn">
+                    Absent
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="student">
+
+            <div>
+                <h4>Aryan Sharma</h4>
+                <small>Roll No: 02</small>
+            </div>
+
+            <div class="actions">
+
+                <button class="present-btn">
+                    Present
+                </button>
+
+                <button class="absent-btn">
+                    Absent
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="student">
+
+            <div>
+                <h4>Sneha Patil</h4>
+                <small>Roll No: 03</small>
+            </div>
+
+            <div class="actions">
+
+                <button class="present-btn">
+                    Present
+                </button>
+
+                <button class="absent-btn">
+                    Absent
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <button id="saveAttendance">
+        Save Attendance & Send WhatsApp
+    </button>
+
+</div>
+
+<script src="attendance.js"></script>
+
+</body>
+</html>

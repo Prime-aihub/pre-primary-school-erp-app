@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Notice Board</title>
+
+<link rel="stylesheet" href="notices.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <a href="dashboard.html">
+            <i class="fas fa-arrow-left"></i>
+        </a>
+
+        <div>
+            <h2>Notice Management</h2>
+            <p>Class: Sr KG - A</p>
+        </div>
+
+    </div>
+
+    <div class="form-card">
+
+        <h3>📢 Create Notice</h3>
+
+        <form id="noticeForm">
+
+            <label>Notice Title</label>
+
+            <input
+            type="text"
+            id="title"
+            placeholder="Enter Notice Title">
+
+            <label>Category</label>
+
+            <select id="category">
+
+                <option>General Notice</option>
+                <option>Homework Reminder</option>
+                <option>Event Reminder</option>
+                <option>Parent Meeting</option>
+                <option>Emergency Notice</option>
+
+            </select>
+
+            <label>Notice Message</label>
+
+            <textarea
+            id="message"
+            rows="5"
+            placeholder="Write notice here..."></textarea>
+
+            <label>Send To</label>
+
+            <select id="recipient">
+
+                <option>All Parents</option>
+                <option>All Students</option>
+                <option>Parents & Students</option>
+
+            </select>
+
+            <button type="submit">
+                Publish Notice
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="notice-history">
+
+        <h3>📋 Recent Notices</h3>
+
+        <div class="notice-card">
+
+            <h4>Annual Day Practice</h4>
+
+            <p>
+                Students should attend practice tomorrow at 9:00 AM.
+            </p>
+
+            <small>Posted Today</small>
+
+        </div>
+
+        <div class="notice-card">
+
+            <h4>Homework Reminder</h4>
+
+            <p>
+                Please complete English writing practice before Friday.
+            </p>
+
+            <small>Posted Yesterday</small>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="notices.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Academic Management</title>
+
+<link rel="stylesheet" href="academics.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <a href="dashboard.html">
+            <i class="fas fa-arrow-left"></i>
+        </a>
+
+        <div>
+            <h2>Academic Management</h2>
+            <p>Class: Sr KG - A</p>
+        </div>
+
+    </div>
+
+    <div class="form-card">
+
+        <h3>📊 Update Student Performance</h3>
+
+        <form id="academicForm">
+
+            <label>Select Student</label>
+
+            <select id="student">
+                <option>Vikrant Patil</option>
+                <option>Aryan Sharma</option>
+                <option>Sneha Patil</option>
+            </select>
+
+            <label>Subject</label>
+
+            <select id="subject">
+                <option>English</option>
+                <option>Mathematics</option>
+                <option>Science</option>
+                <option>Computer</option>
+            </select>
+
+            <label>Marks (%)</label>
+
+            <input
+            type="number"
+            id="marks"
+            placeholder="Enter Marks">
+
+            <label>Teacher Remarks</label>
+
+            <textarea
+            id="remarks"
+            rows="4"
+            placeholder="Enter Remarks"></textarea>
+
+            <button type="submit">
+                Save Academic Record
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="records">
+
+        <h3>📋 Recent Academic Updates</h3>
+
+        <div class="record-card">
+
+            <h4>Vikrant Patil</h4>
+
+            <p>Mathematics - 92%</p>
+
+            <small>
+                Excellent understanding of concepts.
+            </small>
+
+        </div>
+
+        <div class="record-card">
+
+            <h4>Aryan Sharma</h4>
+
+            <p>English - 78%</p>
+
+            <small>
+                Needs more reading practice.
+            </small>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="academics.js"></script>
+
+</body>
+</html>

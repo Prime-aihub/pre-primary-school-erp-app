@@ -1,0 +1,130 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f4f8ff;
+padding:20px;
+}
+
+.header{
+background:linear-gradient(135deg,#7c3aed,#2563eb);
+color:white;
+padding:25px;
+border-radius:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:20px;
+}
+
+.header img{
+width:70px;
+height:70px;
+border-radius:50%;
+border:3px solid white;
+}
+
+.hero-card{
+background:white;
+padding:20px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+margin-bottom:20px;
+}
+
+.overview{
+display:flex;
+justify-content:space-around;
+margin-top:15px;
+}
+
+.overview div{
+text-align:center;
+}
+
+.quick-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+margin-bottom:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:20px;
+text-align:center;
+cursor:pointer;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.card i{
+font-size:30px;
+color:#2563eb;
+margin-bottom:10px;
+}
+
+.attendance-section,
+.task-section{
+background:white;
+padding:20px;
+border-radius:20px;
+margin-bottom:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.attendance-section h2,
+.task-section h2{
+margin-bottom:15px;
+}
+
+.student{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:12px 0;
+border-bottom:1px solid #eee;
+}
+
+.present,
+.absent{
+border:none;
+padding:10px 15px;
+border-radius:10px;
+cursor:pointer;
+color:white;
+}
+
+.present{
+background:#22c55e;
+}
+
+.absent{
+background:#ef4444;
+}
+
+.save-btn{
+width:100%;
+margin-top:20px;
+padding:15px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:15px;
+font-size:16px;
+font-weight:600;
+cursor:pointer;
+}
+
+.task-section ul{
+list-style:none;
+}
+
+.task-section li{
+padding:10px 0;
+border-bottom:1px solid #eee;
+}

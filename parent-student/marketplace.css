@@ -1,0 +1,87 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f4f8ff;
+padding:20px;
+}
+
+.header{
+display:flex;
+align-items:center;
+gap:15px;
+margin-bottom:20px;
+}
+
+.header a{
+font-size:22px;
+color:#2563eb;
+}
+
+.banner{
+background:linear-gradient(135deg,#2563eb,#4f8cff);
+color:white;
+padding:25px;
+border-radius:20px;
+margin-bottom:20px;
+text-align:center;
+}
+
+.banner p{
+margin-top:10px;
+opacity:.9;
+}
+
+.products{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+}
+
+.product-card{
+background:white;
+padding:20px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.emoji{
+font-size:45px;
+margin-bottom:10px;
+}
+
+.product-card p{
+margin:10px 0;
+color:#666;
+font-size:14px;
+}
+
+.price{
+font-size:20px;
+font-weight:bold;
+color:#2563eb;
+margin-bottom:12px;
+}
+
+.product-card button{
+background:#2563eb;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:10px;
+cursor:pointer;
+}
+
+.cart-summary{
+background:white;
+padding:20px;
+border-radius:20px;
+margin-top:20px;
+text-align:center;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}

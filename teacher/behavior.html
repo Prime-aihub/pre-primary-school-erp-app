@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Behavior Management</title>
+
+<link rel="stylesheet" href="behavior.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <a href="dashboard.html">
+            <i class="fas fa-arrow-left"></i>
+        </a>
+
+        <div>
+            <h2>Behavior Management</h2>
+            <p>Class: Sr KG - A</p>
+        </div>
+
+    </div>
+
+    <div class="form-card">
+
+        <h3>😊 Update Student Behavior</h3>
+
+        <form id="behaviorForm">
+
+            <label>Select Student</label>
+
+            <select id="student">
+                <option>Vikrant Patil</option>
+                <option>Aryan Sharma</option>
+                <option>Sneha Patil</option>
+            </select>
+
+            <label>Discipline</label>
+
+            <select id="discipline">
+                <option>Excellent</option>
+                <option>Good</option>
+                <option>Average</option>
+                <option>Needs Improvement</option>
+            </select>
+
+            <label>Participation</label>
+
+            <select id="participation">
+                <option>Excellent</option>
+                <option>Good</option>
+                <option>Average</option>
+                <option>Needs Improvement</option>
+            </select>
+
+            <label>Communication</label>
+
+            <select id="communication">
+                <option>Excellent</option>
+                <option>Good</option>
+                <option>Average</option>
+                <option>Needs Improvement</option>
+            </select>
+
+            <label>Teamwork</label>
+
+            <select id="teamwork">
+                <option>Excellent</option>
+                <option>Good</option>
+                <option>Average</option>
+                <option>Needs Improvement</option>
+            </select>
+
+            <label>Teacher Observation</label>
+
+            <textarea
+            id="remarks"
+            rows="4"
+            placeholder="Enter behavior remarks"></textarea>
+
+            <button type="submit">
+                Save Behavior Record
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="history-card">
+
+        <h3>📋 Recent Updates</h3>
+
+        <div class="record">
+
+            <h4>Vikrant Patil</h4>
+
+            <p>
+                Excellent participation and classroom discipline.
+            </p>
+
+            <small>Updated Today</small>
+
+        </div>
+
+        <div class="record">
+
+            <h4>Sneha Patil</h4>
+
+            <p>
+                Good communication skills and teamwork.
+            </p>
+
+            <small>Updated Yesterday</small>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="behavior.js"></script>
+
+</body>
+</html>

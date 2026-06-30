@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AISTEMiQ School ERP</title>
+
+<link rel="stylesheet" href="login.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="left-panel">
+
+        <img src="assets/images/logo/logo.png" class="logo">
+
+        <h1>AISTEMiQ School ERP</h1>
+
+        <p>Smart Learning • Smart Communication • Smart Management</p>
+
+        <img src="assets/images/student-cartoon.png"
+        class="student-img">
+
+    </div>
+
+    <div class="login-box">
+
+        <h2>Welcome Back 👋</h2>
+
+        <p>Please login to continue</p>
+
+        <form id="loginForm">
+
+            <div class="input-group">
+                <i class="fas fa-user"></i>
+                <input type="text"
+                placeholder="Username"
+                required>
+            </div>
+
+            <div class="input-group">
+                <i class="fas fa-lock"></i>
+                <input type="password"
+                placeholder="Password"
+                required>
+            </div>
+
+            <div class="input-group">
+
+                <i class="fas fa-users"></i>
+
+                <select id="role">
+
+                    <option value="">Select Role</option>
+
+                    <option value="admin">Admin</option>
+
+                    <option value="teacher">Teacher</option>
+
+                    <option value="parent">Parent / Student</option>
+
+                </select>
+
+            </div>
+
+            <button type="submit">
+                Login
+            </button>
+
+        </form>
+
+        <div class="extra-links">
+
+            <a href="#">Forgot Password?</a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="login.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,173 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f4f8ff;
+padding-bottom:90px;
+}
+
+header{
+background:linear-gradient(135deg,#2563eb,#4f8cff);
+color:white;
+padding:25px;
+border-radius:0 0 30px 30px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.profile-pic{
+width:70px;
+height:70px;
+border-radius:50%;
+border:3px solid white;
+}
+
+.hero{
+margin:20px;
+background:white;
+border-radius:25px;
+padding:20px;
+text-align:center;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.hero img{
+width:180px;
+}
+
+.reward-box{
+display:flex;
+justify-content:space-around;
+margin-top:20px;
+background:#eef4ff;
+padding:15px;
+border-radius:15px;
+}
+
+.quick-cards{
+padding:20px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+}
+
+.card{
+background:white;
+padding:20px;
+text-align:center;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+cursor:pointer;
+}
+
+.card i{
+font-size:30px;
+color:#2563eb;
+margin-bottom:10px;
+}
+
+.section{
+padding:20px;
+}
+
+.section h2{
+margin-bottom:15px;
+}
+
+.learning-grid{
+display:grid;
+gap:15px;
+}
+
+.learning-card{
+background:white;
+padding:20px;
+border-radius:20px;
+font-size:25px;
+text-align:center;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.learning-card span{
+display:block;
+margin-top:10px;
+font-size:15px;
+}
+
+.progress-box{
+background:white;
+padding:20px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.subject{
+margin-bottom:15px;
+}
+
+.bar{
+height:12px;
+background:#e5e7eb;
+border-radius:20px;
+margin-top:6px;
+}
+
+.bar span{
+display:block;
+height:100%;
+background:#2563eb;
+border-radius:20px;
+}
+
+.market-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+}
+
+.market-grid div{
+background:white;
+padding:20px;
+text-align:center;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.ai-btn{
+position:fixed;
+right:20px;
+bottom:90px;
+width:65px;
+height:65px;
+border:none;
+border-radius:50%;
+background:#2563eb;
+color:white;
+font-size:28px;
+cursor:pointer;
+}
+
+nav{
+position:fixed;
+bottom:0;
+width:100%;
+background:white;
+display:flex;
+justify-content:space-around;
+padding:15px;
+box-shadow:0 -5px 20px rgba(0,0,0,.08);
+}
+
+nav a{
+font-size:22px;
+color:#888;
+}
+
+nav .active{
+color:#2563eb;
+}

@@ -1,0 +1,123 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f4f8ff;
+padding:20px;
+}
+
+.header{
+display:flex;
+align-items:center;
+gap:15px;
+margin-bottom:25px;
+}
+
+.header a{
+color:#2563eb;
+font-size:22px;
+}
+
+.attendance-card{
+background:white;
+padding:25px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.circle{
+width:140px;
+height:140px;
+margin:auto;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:30px;
+font-weight:700;
+background:conic-gradient(
+#2563eb 0% 96%,
+#e5e7eb 96% 100%
+);
+}
+
+.attendance-card h3{
+margin-top:20px;
+}
+
+.stats{
+display:grid;
+grid-template-columns:1fr 1fr 1fr;
+gap:10px;
+margin-top:20px;
+}
+
+.stat-box{
+background:white;
+padding:20px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.present{
+border-top:5px solid #22c55e;
+}
+
+.absent{
+border-top:5px solid #ef4444;
+}
+
+.holiday{
+border-top:5px solid #f59e0b;
+}
+
+.history{
+margin-top:20px;
+background:white;
+padding:20px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.item{
+display:flex;
+justify-content:space-between;
+padding:12px 0;
+border-bottom:1px solid #eee;
+}
+
+.green{
+color:#22c55e;
+font-weight:600;
+}
+
+.red{
+color:#ef4444;
+font-weight:600;
+}
+
+.teacher-note{
+margin-top:20px;
+background:white;
+padding:20px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+button{
+width:100%;
+margin-top:20px;
+padding:15px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:15px;
+font-size:16px;
+cursor:pointer;
+}
